@@ -1,5 +1,5 @@
 
-<h1 align="center">Hey! I'm Ritesh Gitee👋</h1>
+<h1 align="center">Hey! I'm Ritesh Gitte👋</h1>
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=B.Tech+IT+Student+%40+DTU;C%2B%2B+%7C+Python+Developer;Exploring+AI+%26+Machine+Learning;Building+Projects+%26+Learning+Every+Day" />
@@ -91,7 +91,7 @@
 ---
 
 <div align="center">
-  <i>"Consistency beats motivation. Keep building, keep growing." 🚀</i>
+  <i>"You know, many of life's most avoidable tragedies stem from our great inability at basic comprehension." 🚀</i>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=120&section=footer"/>
 </div>
