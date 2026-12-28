@@ -91,7 +91,7 @@
 ---
 
 <div align="center">
-  <i>"You know, many of life's most avoidable tragedies stem from our great inability at basic comprehension." 🚀</i>
+  <i>"You know, many of life's most avoidable tragedies stem from our great inability at basic comprehension." </i>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=120&section=footer"/>
 </div>
