@@ -76,16 +76,22 @@
 
 ### ⚡ Fun Fact
 
-🧘 I'm also a **State-Level Professional Yoga Player** and a **Delhi Zonal**!
+🧘 I'm also a **State-Level Professional Yoga Player** and a **Delhi Zonal Finalist**!
 
 ---
 
-## 📊 GitHub Statistics
+
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=riteshgitte101&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=riteshgitte101&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img src="./profile/stats.svg" width="48%" alt="GitHub Stats"/>
+  <img src="https://streak-stats.demolab.com?user=riteshgitte101&theme=tokyonight&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=BF91F3" width="48%" alt="GitHub Streak"/>
 </p>
+
+<p align="center">
+  <img src="./profile/top-langs.svg" width="45%" alt="Most Used Languages"/>
+</p>
+
 
 
 ---
