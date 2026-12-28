@@ -69,7 +69,6 @@
 
 ## 🏆 Achievements & Beyond
 
-- 🥇 **Winner — DelTech Intra MUN (2025)**.
 - ⚽ **College Football Team** — Represented DTU in state-level tournaments and inter-university competitions.
 - 🗣️ **Core Member — DebSoc, DTU** — Participated in debating events and institutional activities.
 - 🎭 **Core Member — Yuvan Cultural Council** — Contributed to organising campus-wide events.
